@@ -1,0 +1,19 @@
+User-agent: GPTBot
+User-agent: ClaudeBot
+User-agent: Google-Extended
+Disallow: /cv/
+Disallow: /cv$
+Disallow: /profile.webp
+
+User-agent: OAI-SearchBot
+User-agent: Claude-SearchBot
+User-agent: PerplexityBot
+Disallow: /cv/
+Disallow: /cv$
+Disallow: /profile.webp
+
+User-agent: *
+Disallow: /profile.webp
+Allow: /
+
+Sitemap: https://www.yoonhwan.com/sitemap.xml
