@@ -382,3 +382,14 @@ article.column-body footer{font-size:10.5pt;color:#555}
   #cv-view{max-width:100%}
   .dark .profile{grid-template-columns:minmax(0,1fr) min(267px,25.3%);column-gap:3.7%}
 }
+
+@media (min-width:701px) and (max-width:1099px) and (orientation:portrait){
+.dark .profile .bio{display:contents}
+.dark .profile .bio>p{grid-column:1}
+.dark .profile .bio>p:nth-child(1){grid-row:2}
+.dark .profile .bio>p:nth-child(2){grid-row:3}
+.dark .profile .bio>p:nth-child(3){grid-row:4}
+.dark .profile .bio>p:nth-child(n+4){grid-column:1/-1}
+.dark .profile .portrait{grid-row:2/5;position:relative;padding:0}
+.dark .profile .portrait img{position:absolute;top:4px;width:100%;height:calc(100% - 9px);object-fit:cover;object-position:center 15%}
+}
