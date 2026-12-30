@@ -383,7 +383,7 @@ article.column-body footer{font-size:10.5pt;color:#555}
   .dark .profile{grid-template-columns:minmax(0,1fr) min(267px,25.3%);column-gap:3.7%}
 }
 
-@media (min-width:701px) and (max-width:1099px) and (orientation:portrait){
+@media (min-width:701px) and (max-width:1099px){
 .dark .profile .bio{display:contents}
 .dark .profile .bio>p{grid-column:1}
 .dark .profile .bio>p:nth-child(1){grid-row:2}
