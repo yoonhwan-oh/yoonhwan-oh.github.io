@@ -393,3 +393,5 @@ article.column-body footer{font-size:10.5pt;color:#555}
 .dark .profile .portrait{grid-row:2/5;position:relative;padding:0}
 .dark .profile .portrait img{position:absolute;top:4px;width:100%;height:calc(100% - 9px);object-fit:cover;object-position:center 15%}
 }
+
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
